@@ -201,7 +201,7 @@ export class RidesService {
       );
     }
 
-    // Check available seats
+    // Combien de places restantes dans le véhicule
     const confirmedReservations = await this.reservationsRepository.find({
       where: {
         id_rides: rideId,
